@@ -1,0 +1,20 @@
+{
+  "id": "theme-notion",
+  "name": "Notion theme",
+  "version": "1.0.0",
+  "minAtomdVersion": "1.7.0",
+  "description": "Notion-style: warm off-white ground, brown-grey ink and a quiet blue accent.",
+  "author": "atomd",
+  "api": 1,
+  "contributes": {
+    "themes": [
+      {
+        "id": "notion",
+        "name": "Notion",
+        "path": "themes/notion.json"
+      }
+    ]
+  },
+  "icon": "icon.svg",
+  "repo": "ryzencool/atomd-theme-notion"
+}

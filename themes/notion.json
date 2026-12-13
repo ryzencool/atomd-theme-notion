@@ -1,0 +1,40 @@
+{
+  "atomdTheme": 2,
+  "cssVars": {
+    "theme": {
+      "surface-sidebar": "transparent",
+      "seam-sidebar": "transparent",
+      "seam-tabbar": "transparent",
+      "seam-split": "var(--border)",
+      "tab-shape": "attached",
+      "tab-active": "var(--surface-page)",
+      "tab-radius": "4px",
+      "radius": "0.375rem",
+      "text-doc": "16px"
+    },
+    "light": {
+      "background": "#ffffff",
+      "foreground": "#37352f",
+      "primary": "#2383e2",
+      "border": "#f0efed",
+      "surface-window": "#f9f8f7",
+      "surface-tabbar": "#f9f8f7",
+      "surface-page": "#ffffff",
+      "sidebar-selected": "#eeedec",
+      "sidebar-accent": "#f1f0ef",
+      "tab-hover": "#f1f0ef"
+    },
+    "dark": {
+      "background": "#191919",
+      "foreground": "#e3e2e0",
+      "primary": "#529cca",
+      "border": "#2a2a2a",
+      "surface-window": "#202020",
+      "surface-tabbar": "#202020",
+      "surface-page": "#191919",
+      "sidebar-selected": "#2c2c2c",
+      "sidebar-accent": "#262626",
+      "tab-hover": "#262626"
+    }
+  }
+}
