@@ -1,5 +1,7 @@
 # Notion for atomd
 
+[简体中文](README.zh-CN.md)
+
 Notion-style: warm off-white ground, brown-grey ink and a quiet blue accent.
 
 ![Notion, light](previews/light.png)

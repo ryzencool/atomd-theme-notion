@@ -2,6 +2,9 @@
   "atomdTheme": 2,
   "cssVars": {
     "theme": {
+      "window-material": "sidebar",
+      "tab-place": "window",
+      "pane-radius": "0px",
       "surface-sidebar": "transparent",
       "seam-sidebar": "transparent",
       "seam-tabbar": "transparent",
@@ -17,24 +20,24 @@
       "foreground": "#37352f",
       "primary": "#2383e2",
       "border": "#f0efed",
-      "surface-window": "#f9f8f7",
-      "surface-tabbar": "#f9f8f7",
+      "surface-window": "color-mix(in srgb, #f9f8f7 55%, transparent)",
+      "surface-tabbar": "transparent",
       "surface-page": "#ffffff",
-      "sidebar-selected": "#eeedec",
-      "sidebar-accent": "#f1f0ef",
-      "tab-hover": "#f1f0ef"
+      "sidebar-selected": "color-mix(in srgb, #37352f 9%, transparent)",
+      "sidebar-accent": "color-mix(in srgb, #37352f 5%, transparent)",
+      "tab-hover": "color-mix(in srgb, #37352f 5%, transparent)"
     },
     "dark": {
       "background": "#191919",
       "foreground": "#e3e2e0",
       "primary": "#529cca",
       "border": "#2a2a2a",
-      "surface-window": "#202020",
-      "surface-tabbar": "#202020",
+      "surface-window": "color-mix(in srgb, #202020 65%, transparent)",
+      "surface-tabbar": "transparent",
       "surface-page": "#191919",
-      "sidebar-selected": "#2c2c2c",
-      "sidebar-accent": "#262626",
-      "tab-hover": "#262626"
+      "sidebar-selected": "color-mix(in srgb, #ffffff 10%, transparent)",
+      "sidebar-accent": "color-mix(in srgb, #ffffff 5%, transparent)",
+      "tab-hover": "color-mix(in srgb, #ffffff 5%, transparent)"
     }
   }
 }

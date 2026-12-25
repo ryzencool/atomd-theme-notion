@@ -1,9 +1,17 @@
 {
   "id": "theme-notion",
-  "name": "Notion theme",
-  "version": "1.0.0",
+  "name": {
+    "en": "Notion theme",
+    "zh-CN": "Notion 主题",
+    "zh-TW": "Notion 主題"
+  },
+  "version": "1.1.0",
   "minAtomdVersion": "1.7.0",
-  "description": "Notion-style: warm off-white ground, brown-grey ink and a quiet blue accent.",
+  "description": {
+    "en": "Notion-style: warm off-white ground, brown-grey ink and a quiet blue accent.",
+    "zh-CN": "Notion 风格：暖白底色，棕灰文字，淡淡的蓝色强调。",
+    "zh-TW": "Notion 風格：暖白底色，棕灰文字，淡淡的藍色強調。"
+  },
   "author": "atomd",
   "api": 1,
   "contributes": {
